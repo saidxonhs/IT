@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Blogim - Shaxsiy Veb Sayt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">📝 Mening Blogim</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                <li><a href="#posts" class="nav-link">Postlar</a></li>
+                <li><a href="#about" class="nav-link">Men haqimda</a></li>
+                <li><a href="#contact" class="nav-link">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Salom, Men Husenxonov Saidxon!</h1>
+            <p class="hero-subtitle">Mafkura, texnologiya va hayotim haqida yozman</p>
+            <button class="cta-button"
+                onclick="document.getElementById('posts').scrollIntoView({behavior: 'smooth'})">Postlarni
+                O'qing</button>
+        </div>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <section id="posts" class="posts-section">
+        <h2 class="section-title">So'nggi Postlar</h2>
+        <div class="posts-grid">
+            <article class="post-card">
+                <div class="post-header">
+                    <h3>Veb Dizayn Maslahatlar</h3>
+                    <span class="post-date">2026-05-05</span>
+                </div>
+                <p class="post-excerpt">Zamonaviy veb-saytlar uchun ranglar va dizaynining ahammiyati haqida suhbat...
+                </p>
+                <a href="#" class="read-more">Batafsil O'qing →</a>
+            </article>
+
+            <article class="post-card">
+                <div class="post-header">
+                    <h3>JavaScript Asosiy Tushunchalar</h3>
+                    <span class="post-date">2026-05-03</span>
+                </div>
+                <p class="post-excerpt">JavaScript-ning asosiy tushunchalarini o'rganamiz: o'zgaruvchilar,
+                    funksiyalar...</p>
+                <a href="#" class="read-more">Batafsil O'qing →</a>
+            </article>
+
+            <article class="post-card">
+                <div class="post-header">
+                    <h3>Hayotdan Darslar</h3>
+                    <span class="post-date">2026-05-01</span>
+                </div>
+                <p class="post-excerpt">Kunlik hayotdan o'rgangan eng muhim darslar va ulardan foydalanish...</p>
+                <a href="#" class="read-more">Batafsil O'qing →</a>
+            </article>
+
+            <article class="post-card">
+                <div class="post-header">
+                    <h3>Texnologiya Tendentsiyalari 2026</h3>
+                    <span class="post-date">2026-04-28</span>
+                </div>
+                <p class="post-excerpt">2026 yil texnologiyasida qanday yangiliklar kutilmoqda: AI, IoT va boshqalar...
+                </p>
+                <a href="#" class="read-more">Batafsil O'qing →</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>Men Haqimda</h2>
+            <p>Salom! Men Husenxonov Saidxon, veb-dizayner va dasturchi. Men zamonaviy texnologiyalar bilan ishlash qiziq, yangi
+                narsalarni o'rganish va o'z tajribamni boshqalarga baham berish yoqadi.</p>
+            <p>Bu blogda men texnologiya, dizayn va kunlik hayotimdan boshqa mavzularda yozaman. Menga qo'shilishni
+                iltimos qiling!</p>
+            <div class="skills">
+                <span class="skill-tag">HTML & CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Web Design</span>
+                <span class="skill-tag">UI/UX</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Men Bilan Bog'lanish</h2>
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Sizning ismingiz" required>
+            <input type="email" placeholder="Email manzilingiz" required>
+            <textarea placeholder="Habar" rows="5" required></textarea>
+            <button type="submit" class="submit-btn">Yuborish</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Mening Blogim. Barcha huquqlar himoyalangan.</p>
+        <div class="social-links">
+            <a href="#" class="social-icon">Twitter</a>
+            <a href="#" class="social-icon">Instagram</a>
+            <a href="#" class="social-icon">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
